@@ -1,7 +1,7 @@
 ## Hi there 👋
 
 <!--
-**kilihik/kilihik** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Kirill Safeev/Kirill Stafeev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
 
